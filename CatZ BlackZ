@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CatZ BlackZ — Terms of Service</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+  h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
+</style>
+</head>
+<body>
+<h1>CatZ BlackZ — Terms of Service</h1>
+<p><strong>Last updated:</strong> December 10, 2026</p>
+
+<h2>1. What the bot does</h2>
+<p>CatZ BlackZ is a moderation bot for Discord. It can moderate servers, ban users, and generate images.</p>
+
+<h2>2. Acceptable use</h2>
+<p>By adding CatZ BlackZ to your server you agree to use it responsibly and in accordance with Discord's Terms of Service and Community Guidelines. You are responsible for how the bot is used in your server.</p>
+
+<h2>3. Banning</h2>
+<p>The bot can ban users from your server. Use this feature only in accordance with your own server rules and Discord's policies. CatZ BlackZ is a tool; the server owner is responsible for moderation decisions.</p>
+
+<h2>4. Image generation</h2>
+<p>Generated images are provided "as is". The bot does not guarantee the accuracy or appropriateness of generated content.</p>
+
+<h2>5. Limitations</h2>
+<p>The bot is provided "as is" without warranties of any kind. We are not liable for any damages arising from its use or unavailability.</p>
+
+<h2>6. Changes</h2>
+<p>These terms may be updated from time to time. Continued use of the bot after changes means you accept the new terms.</p>
+
+<h2>7. Contact</h2>
+<p>For questions, contact the bot owner through the server where you added CatZ BlackZ.</p>
+</body>
+</html>
