@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CatZ BlackZ — Privacy Policy</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+  h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
+</style>
+</head>
+<body>
+<h1>CatZ BlackZ — Privacy Policy</h1>
+<p><strong>Last updated:</strong> December 10, 2026</p>
+
+<h2>1. Data we process</h2>
+<p>CatZ BlackZ processes data needed for its moderation functions: user IDs, server IDs, and the content of moderation commands (such as who is banned and why). Records of moderation actions are stored to keep server moderation transparent.</p>
+
+<h2>2. Image generation</h2>
+<p>Text descriptions sent to the image generation feature are processed to create the requested image. Generated images are not stored or used for any other purpose.</p>
+
+<h2>3. How data is used</h2>
+<p>Data is used solely to operate the bot: moderation, logging, and image generation. We do not sell or share your data with third parties for marketing purposes.</p>
+
+<h2>4. Data retention</h2>
+<p>Moderation logs are retained as long as needed to operate the bot and may be removed by the server owner or the bot owner.</p>
+
+<h2>5. Contact</h2>
+<p>For privacy questions, contact the bot owner through the server where you added CatZ BlackZ.</p>
+</body>
+</html>
